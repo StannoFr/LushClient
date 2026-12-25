@@ -1,24 +1,24 @@
 /* The same look as the title screen in the game. */
 @font-face { font-family: Figtree; src: url(figtree-latin-wght-normal.woff2); font-weight: 300 900; font-display: swap; }
-:root { font: 500 17px/1.6 Figtree, system-ui, sans-serif; color: #f2f2f3; background: #121214; }
+:root { font: 500 17px/1.6 Figtree, system-ui, sans-serif; color: #f2f2f3; background: #101812; }
 * { box-sizing: border-box; margin: 0; }
-a { color: #ff8087; text-underline-offset: 4px; }
+a { color: #7fd694; text-underline-offset: 4px; }
 :focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
 .title { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: url(world.webp) 50% / cover fixed; }
 .title main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 20px 24px; text-align: center; }
-.title h1 img { display: block; width: 220px; height: auto; }
+.title h1 img { display: block; width: 340px; height: auto; }
 .title p { margin: 26px 0 28px; max-width: 34ch; font-size: 19px; line-height: 1.45; text-wrap: balance; text-shadow: 0 1px 4px rgb(0 0 0 / .6); }
 .menu { width: min(440px, 100%); display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.btn { height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: rgb(18 18 20 / .76); color: #fff; font: 600 17px/1 Figtree, sans-serif; text-decoration: none; transition: background .12s; }
-.btn:hover { background: rgb(58 58 62 / .86); }
-.btn.red { grid-column: 1 / -1; height: 116px; flex-direction: column; gap: 14px; border-radius: 22px; background: #d92f39; font-size: 20px; }
-.btn.red:hover { background: #e6414b; }
+.btn { height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: rgb(15 23 17 / .8); color: #fff; font: 600 17px/1 Figtree, sans-serif; text-decoration: none; transition: background .12s; }
+.btn:hover { background: rgb(46 66 51 / .9); }
+.btn.main { grid-column: 1 / -1; height: 116px; flex-direction: column; gap: 14px; border-radius: 22px; background: #23834a; font-size: 20px; }
+.btn.main:hover { background: #2b9857; }
 svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .title .tip { margin: 20px 0 0; max-width: none; font-size: 15px; color: #e4e4e7; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 30px; padding: 20px 28px; color: #d6d6da; font-size: 14px; }
 .title footer { text-shadow: 0 1px 4px rgb(0 0 0 / .7); }
-@media (max-width: 700px) { .title h1 img { width: 180px; } footer { justify-content: center; text-align: center; padding: 16px 20px; } }
+@media (max-width: 700px) { .title h1 img { width: 270px; } footer { justify-content: center; text-align: center; padding: 16px 20px; } }
 
 /* Privacy */
 .text { max-width: 68ch; margin: auto; padding: 56px 24px 24px; }

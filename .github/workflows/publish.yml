@@ -12,8 +12,8 @@ jobs:
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           tag="${GITHUB_REF_NAME#incoming/}"
-          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --draft --target main --title "FrClient ${tag#v}" --notes "Download FrClient-Setup.exe and open it. Already have FrClient? It updates by itself."
-          gh release upload "$tag" dist/FrClient-Setup.exe dist/latest.json --clobber
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --draft --target main --title "LushClient ${tag#v}" --notes "Download LushClient-Setup.exe and open it. Already have LushClient? It updates by itself."
+          gh release upload "$tag" dist/LushClient-Setup.exe dist/latest.json --clobber
           # Only visible once both files are there, so nobody gets half an update.
           gh release edit "$tag" --draft=false --latest
           git push origin --delete "$GITHUB_REF_NAME"
